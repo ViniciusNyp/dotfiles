@@ -44,11 +44,11 @@
     "security-guidance@claude-plugins-official": [
       {
         "scope": "user",
-        "installPath": "/Users/viniciusnyp/.claude/plugins/cache/claude-plugins-official/security-guidance/2.0.17",
-        "version": "2.0.17",
+        "installPath": "/Users/viniciusnyp/.claude/plugins/cache/claude-plugins-official/security-guidance/2.0.23",
+        "version": "2.0.23",
         "installedAt": "2026-04-06T13:50:01.332Z",
-        "lastUpdated": "2026-10-27T15:10:43.056Z",
-        "gitCommitSha": "41f619d61b999adec1a1c8deb97d1a5b6ac35bb6"
+        "lastUpdated": "2026-12-07T01:21:05.079Z",
+        "gitCommitSha": "669039194fe272fe458c3c112cb6441b6dcc25a2"
       }
     ],
     "claude-code-wakatime@wakatime": [
@@ -64,21 +64,21 @@
     "github@claude-plugins-official": [
       {
         "scope": "user",
-        "installPath": "/Users/viniciusnyp/.claude/plugins/cache/claude-plugins-official/github/a7ba5b93db0c",
-        "version": "a7ba5b93db0c",
+        "installPath": "/Users/viniciusnyp/.claude/plugins/cache/claude-plugins-official/github/669039194fe2",
+        "version": "669039194fe2",
         "installedAt": "2026-07-13T11:32:53.704Z",
-        "lastUpdated": "2026-10-30T19:21:15.179Z",
-        "gitCommitSha": "a7ba5b93db0c7c8d17f3f1d25853adca79598a1a"
+        "lastUpdated": "2026-12-07T01:21:05.080Z",
+        "gitCommitSha": "669039194fe272fe458c3c112cb6441b6dcc25a2"
       }
     ],
     "slack@claude-plugins-official": [
       {
         "scope": "user",
-        "installPath": "/Users/viniciusnyp/.claude/plugins/cache/claude-plugins-official/slack/1.4.1",
-        "version": "1.4.1",
+        "installPath": "/Users/viniciusnyp/.claude/plugins/cache/claude-plugins-official/slack/1.9.0",
+        "version": "1.9.0",
         "installedAt": "2026-05-08T11:22:55.772Z",
-        "lastUpdated": "2026-10-12T11:25:21.801Z",
-        "gitCommitSha": "b073ebc2fc500b52e781f5fd17ebb9ad462363dc"
+        "lastUpdated": "2026-12-03T15:40:28.872Z",
+        "gitCommitSha": "6ea15dfc0ae807d72ee61e780ec99e1376d2b095"
       }
     ],
     "commit-commands@claude-plugins-official": [
@@ -94,11 +94,11 @@
     "figma@claude-plugins-official": [
       {
         "scope": "user",
-        "installPath": "/Users/viniciusnyp/.claude/plugins/cache/claude-plugins-official/figma/2.2.157",
-        "version": "2.2.157",
+        "installPath": "/Users/viniciusnyp/.claude/plugins/cache/claude-plugins-official/figma/2.2.211",
+        "version": "2.2.211",
         "installedAt": "2026-07-13T14:15:58.208Z",
-        "lastUpdated": "2026-10-15T14:35:05.979Z",
-        "gitCommitSha": "f2789420e7e8b4e2465dfeb1e12e1fc6a31397e5"
+        "lastUpdated": "2026-11-18T20:11:15.054Z",
+        "gitCommitSha": "43a06ff1738935ad5c3d9b0437b5373aaf45cdc3"
       }
     ],
     "mattpocock-skills@claude-plugins-official": [
