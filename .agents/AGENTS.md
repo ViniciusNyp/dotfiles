@@ -75,4 +75,15 @@ Skip for: typo fixes, doc-only edits, IDE renames, single-line comment changes, 
 
 In any credithawk repo or worktree (including `~/.t3/worktrees/`), read `~/pubgenius/AGENTS.md` first. It maps where shared notes, plans and docs live outside the repo.
 
+## My skills win
+
+Skills in `~/.agents/skills` (`ship`, `full-send`, `babysit-pr`, `review`, `review-loop`, `council`, `dev`, `bugfix`, `takeover`, `modernize`) override default behavior and similar built-in or plugin skills:
+- Invoking one is my explicit ask for every action it lists: branching, commits, pushes, draft PRs, simulators, running the app. Don't stop to re-confirm those. Its own limits still apply (drafts stay local, no merge, no ready-for-review).
+- Pick mine over look-alikes: `review` over `code-review`, `ship` over `commit-push-pr`. Plugin skills mine call by name (`pr`, `tdd`, `diagnosing-bugs`, `prototype`, `research`) stay in use.
+- When a harness or host rule (T3 PR watching, commit/push confirmations) conflicts with a running skill's step, follow the skill and say which rule it overrode.
+
+## Browser
+
+For any task in my real browser (logged-in sites, forms, job applications), use the `playwright-cli` skill attached to my Chrome: `playwright-cli -s=me attach --extension=chrome`. Never launch a fresh browser or profile for these. Stop before any final submit or payment and let me click it. chrome-devtools MCP is for debugging only.
+
 @RTK.md
